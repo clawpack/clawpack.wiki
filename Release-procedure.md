@@ -31,6 +31,11 @@ Release candidate procedure:
     git push
 ```
 1.  Tag commit to match version number in setup.py (30 seconds)
+```
+    cd clawpack
+    git tag -a 5.0.0rc-alpha
+    git push --tags
+```
 1.  Roll tarball and any other formats (30-60 minutes)
 ```
 # brew install git-archive-all
