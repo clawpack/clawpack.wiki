@@ -13,16 +13,23 @@ Release candidate procedure:
     git add setup.py
     git commit
 ```
-1.  Update version number in doc/doc/conf.py and upload to clawpack.github.com
+1.  Update version number in doc/doc/conf.py
 ```
     cd doc/doc
     vim conf.py
         version = 5.0
         release = 5.0.0rc-alpha
     save conf.py
-    make html
     git add conf.py
     git commit
+```
+1. Rebuild docs and galleries and upload to clawpack.github.com
+```
+    cd clawpack/doc/doc/pyclaw/gallery
+    python make_plots.py
+    python gallery.py
+    cd ../..
+    make html
     bash rsync_clawpack.github.sh
 ```
 1.  Upload documentation to GitHub
