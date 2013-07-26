@@ -66,4 +66,4 @@ Proper release procedure:
 1.  Announce release notes to mailing lists
 
 References:
-[An Example PyPI Project](http://pythonhosted.org/an_example_pypi_project/)
+[PyBayes release procedure](https://github.com/strohel/PyBayes/blob/master/HACKING.rst)
