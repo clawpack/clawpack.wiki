@@ -3,6 +3,17 @@ Release candidate procedure:
 1.  Release notes: to be placed on the wiki and distributed to mailing lists (5 minutes)
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits) (5 minutes)
 1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others (15 minutes)
+
+```
+    vim setup.py
+        MAJOR               = 5
+        MINOR               = 0
+        MICRO               = 0
+        TYPE                = 'rc-alpha'
+    git add setup.py
+    git commit
+```
+
 1.  Update version number in doc/doc/conf.py and upload to clawpack.github.com (5 minutes)
 
 ```
