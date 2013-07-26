@@ -4,6 +4,17 @@ Release candidate procedure:
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits) (5 minutes)
 1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others (15 minutes)
 1.  Update version number in doc/doc/conf.py and upload to clawpack.github.com (5 minutes)
+
+    cd doc/doc
+    vim conf.py
+        version = 5.0
+        release = 5.0.0rc-alpha
+    save conf.py
+    make html
+    git add conf.py
+    git commit
+    bash rsync_clawpack.github.sh
+
 1.  Upload documentation to GitHub (5 minutes)
 1.  Tag commit to match version number in setup.py (30 seconds)
 1.  Roll tarball and any other formats (30-60 minutes)
