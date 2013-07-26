@@ -1,5 +1,6 @@
 Release candidate procedure:
 
+1.  Make sure all submodules are at master and that tests pass.
 1.  Release notes: to be placed on the wiki and distributed to mailing lists (5 minutes)
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits) (5 minutes)
 1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others (15 minutes)
