@@ -1,0 +1,19 @@
+Release candidate process:
+
+1.  Release notes (2-3 paragraphs for dissemination to mailing lists) (5 minutes)
+1.  Changelog (Extended annotated review of major pull requests and commits) (5 minutes)
+1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others (15 minutes)
+1.  Update version number in doc/doc/conf.py and upload to clawpack.github.com (5 minutes)
+1.  Upload documentation to GitHub (5 minutes)
+1.  Tag commit (30 seconds)
+1.  Roll tarball and any other formats (30-60 minutes)
+1.  Upload tarballs/binaries to GitHub (10 minutes)
+1.  Update PyPI (30 minutes)
+1.  Announce to claw-dev (5 minutes)
+1.  Close any issues that arise (3 years)
+1.  Repeat until issues stop arising (3 years)
+
+Proper release:
+
+1.  Roll conda, hashdist, other installers
+1.  Announce release notes to mailing lists
