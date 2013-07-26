@@ -1,4 +1,4 @@
-Release candidate process:
+Release candidate procedure:
 
 1.  Release notes: to be placed on the wiki and distributed to mailing lists (5 minutes)
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits) (5 minutes)
@@ -13,7 +13,7 @@ Release candidate process:
 1.  Close any issues that arise (3 years)
 1.  Repeat until issues stop arising (3 years)
 
-Proper release:
+Proper release procedure:
 
 1.  Roll conda, hashdist, other installers
 1.  Announce release notes to mailing lists
