@@ -1,3 +1,3 @@
 Welcome to the clawpack wiki!
 
-[[Release]]
+[[Release|Release-procedure]]
