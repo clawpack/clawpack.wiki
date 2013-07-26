@@ -50,6 +50,10 @@ Drag and drop tar.gz file.
 ```
 1.  Update PyPI (30 minutes)
 ```
+git branch -b 5.0.x
+git add setup.py
+# add new download_url
+git push clawpack 5.0.x:5.0.x
 python setup.py register
 ```
 1.  Announce to claw-dev (5 minutes)
