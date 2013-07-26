@@ -44,6 +44,10 @@ git-archive-all clawpack-rc-alpha.tar
 gzip clawpack-rc-alpha.tar
 ```
 1.  Upload tarballs/binaries to GitHub (10 minutes)
+```
+https://github.com/clawpack/clawpack/releases
+Drag and drop tar.gz file.
+```
 1.  Update PyPI (30 minutes)
 1.  Announce to claw-dev (5 minutes)
 1.  Close any issues that arise (3 years)
