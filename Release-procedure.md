@@ -40,6 +40,7 @@ Release candidate procedure:
 ```
 # brew install git-archive-all
 git-archive-all clawpack-rc-alpha.tar
+gzip clawpack-rc-alpha.tar
 ```
 1.  Upload tarballs/binaries to GitHub (10 minutes)
 1.  Update PyPI (30 minutes)
