@@ -49,6 +49,9 @@ https://github.com/clawpack/clawpack/releases
 Drag and drop tar.gz file.
 ```
 1.  Update PyPI (30 minutes)
+```
+python setup.py register
+```
 1.  Announce to claw-dev (5 minutes)
 1.  Close any issues that arise (3 years)
 1.  Repeat until issues stop arising (3 years)
