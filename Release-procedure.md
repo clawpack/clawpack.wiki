@@ -3,7 +3,6 @@ Release candidate procedure:
 1.  Release notes: to be placed on the wiki and distributed to mailing lists (5 minutes)
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits) (5 minutes)
 1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others (15 minutes)
-
 ```
     vim setup.py
         MAJOR               = 5
@@ -13,9 +12,7 @@ Release candidate procedure:
     git add setup.py
     git commit
 ```
-
 1.  Update version number in doc/doc/conf.py and upload to clawpack.github.com (5 minutes)
-
 ```
     cd doc/doc
     vim conf.py
@@ -27,16 +24,13 @@ Release candidate procedure:
     git commit
     bash rsync_clawpack.github.sh
 ```
-
 1.  Upload documentation to GitHub (5 minutes)
 1.  Tag commit to match version number in setup.py (30 seconds)
 1.  Roll tarball and any other formats (30-60 minutes)
-
 ```
 # brew install git-archive-all
 git-archive-all clawpack-rc-alpha.tar
 ```
-
 1.  Upload tarballs/binaries to GitHub (10 minutes)
 1.  Update PyPI (30 minutes)
 1.  Announce to claw-dev (5 minutes)
