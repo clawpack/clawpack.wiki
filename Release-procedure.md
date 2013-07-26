@@ -25,6 +25,11 @@ Release candidate procedure:
     bash rsync_clawpack.github.sh
 ```
 1.  Upload documentation to GitHub (5 minutes)
+```
+    cd clawpack/clawpack.github.com
+    git commit -a
+    git push
+```
 1.  Tag commit to match version number in setup.py (30 seconds)
 1.  Roll tarball and any other formats (30-60 minutes)
 ```
