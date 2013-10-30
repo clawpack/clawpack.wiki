@@ -66,7 +66,8 @@ git push clawpack 5.0.x:5.0.x
 python setup.py register
 ```
 
-Upload file: https://pypi.python.org/pypi?name=clawpack&version=5.0.0rc-alpha&:action=files
+1. Upload file: https://pypi.python.org/pypi?name=clawpack&version=5.0.0rc-alpha&:action=files
+
 1.  Announce to claw-dev
 1.  Close any issues that arise
 1.  Repeat until issues stop arising
