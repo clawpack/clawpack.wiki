@@ -59,10 +59,12 @@ Drag and drop tar.gz file.
 ```
 git branch -b 5.0.x
 git add setup.py
-# add new download_url
 git push clawpack 5.0.x:5.0.x
 python setup.py register
 ```
+
+1. Update download URL under "full install" at http://clawpack.github.io/doc/installing.html.
+
 Upload file: https://pypi.python.org/pypi?name=clawpack&version=5.0.0rc-alpha&:action=files
 1.  Announce to claw-dev
 1.  Close any issues that arise
