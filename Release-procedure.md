@@ -3,7 +3,7 @@ Release candidate procedure:
 1.  Make sure that clawpack/clawpack points to the latest master intended for release on each of the submodules and that tests pass.
 1.  Release notes: to be placed on the wiki and distributed to mailing lists
 1.  Edit changelog in clawpack/changes.md (Extended annotated review of major pull requests and commits)
-1.  Update/commit version number in clawpack/clawpack/setup.py, remove all others
+1.  Update/commit version number in clawpack/setup.py, remove all others
 ```
     vim setup.py
         MAJOR               = 5
