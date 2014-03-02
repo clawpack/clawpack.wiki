@@ -47,8 +47,8 @@ Release candidate procedure:
 1.  Roll tarball and any other formats
 ```
 # brew install git-archive-all
-git-archive-all clawpack-rc-alpha.tar
-gzip clawpack-rc-alpha.tar
+git-archive-all --prefix clawpack-5.0.0/ clawpack-5.0.0.tar
+gzip clawpack-5.0.0.tar
 ```
 1.  Upload tarballs/binaries to GitHub
 ```
