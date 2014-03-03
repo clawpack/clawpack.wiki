@@ -1,4 +1,4 @@
-Release candidate procedure:
+## Release candidate procedure:
 
 1.  Make sure that clawpack/clawpack points to the latest master intended for release on each of the submodules and that tests pass.
 2.  Release notes: to be placed on the wiki and distributed to mailing lists
@@ -72,7 +72,7 @@ python setup.py register
 15.  Close any issues that arise
 16.  Repeat until issues stop arising
 
-Proper release procedure:
+## Proper release procedure:
 
 1.  Roll conda, hashdist, other installers
 2.  Announce release notes to mailing lists
