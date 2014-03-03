@@ -60,7 +60,7 @@ Drag and drop tar.gz file.
 
 12.  Update PyPI
 ```
-git branch -b 5.0.x
+git checkout -b 5.0.x
 git add setup.py
 git push clawpack 5.0.x:5.0.x
 python setup.py register
