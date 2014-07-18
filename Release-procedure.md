@@ -48,8 +48,8 @@
 *  Roll tarball and any other formats
 ```
 # brew install git-archive-all
-git-archive-all --prefix clawpack-5.0.0/ clawpack-5.0.0.tar
-gzip clawpack-5.0.0.tar
+git-archive-all --prefix clawpack-5.0.0rc/ clawpack-5.0.0rc.tar
+gzip clawpack-5.0.0rc.tar
 ```
 *  Upload tarballs/binaries to GitHub
 ```
@@ -75,7 +75,7 @@ python setup.py register
 
 ### Proper release procedure:
 
-*  Tag each repository with v5.2.0 and push
+*  Tag each repository with v5.0.0 and push
 *  Roll conda, hashdist, other installers
 *  Announce release notes to claw-users
 
