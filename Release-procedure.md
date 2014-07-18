@@ -48,6 +48,7 @@
 *  Roll tarball and any other formats
 ```
 # brew install git-archive-all
+cd $CLAW
 git-archive-all --prefix clawpack-5.0.0rc/ clawpack-5.0.0rc.tar
 gzip clawpack-5.0.0rc.tar
 ```
