@@ -23,7 +23,7 @@
     git add conf.py
     git commit
 ```
-* Update change logs in the doc/doc directory following the suggestions at https://github.com/clawpack/doc/pull/57.
+
 * Rebuild docs and galleries and upload to clawpack.github.com
 ```
     cd clawpack/doc/doc/pyclaw/gallery
@@ -83,6 +83,7 @@ python setup.py register
     git tag v5.0.0
     git push --tags upstream
 ```
+* Update change logs in the doc/doc directory following the suggestions at https://github.com/clawpack/doc/pull/57.
 *  Roll conda, hashdist, other installers
 *  Announce release notes to claw-users
 
