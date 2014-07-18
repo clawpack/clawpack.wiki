@@ -43,7 +43,7 @@
 ```
     cd clawpack
     git tag -a 5.0.0rc-alpha
-    git push --tags    # note: must push directly to clawpack on github, not to fork
+    git push --tags upstream  # note: must push directly to clawpack on github, not to your fork
 ```
 *  Roll tarball and any other formats
 ```
@@ -76,7 +76,13 @@ python setup.py register
 
 ### Proper release procedure:
 
-*  Tag each repository with v5.0.0 and push
+*  Tag each repository with v5.0.0 and push to upstream:
+```
+    git co master
+    git pull
+    git tag v5.0.0
+    git push --tags upstream
+```
 *  Roll conda, hashdist, other installers
 *  Announce release notes to claw-users
 
