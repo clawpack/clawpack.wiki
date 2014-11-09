@@ -3,3 +3,4 @@
 - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](https://github.com/clawpack/riemann/issues/92)
 - CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
 - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
+- CEP #6: [Install all Python code to site-packages](cep6)
