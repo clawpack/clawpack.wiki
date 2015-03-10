@@ -10,3 +10,7 @@ Some of us may also be around on Friday, March 20, continuing to hack in a coffe
 - Visualization: [visclaw issues](https://github.com/clawpack/visclaw/issues), [griddle](https://github.com/ketch/griddle), yt for 3d, etc.
   
 - Riemann solvers: Further discussion of the [enhancement proposals](https://github.com/clawpack/clawpack/wiki/Enhancement-Proposals)
+
+- Proposal to separate the guts of geometry, solution/state, IO, and plotting as an independent package, possibly outside the Clawpack namespace:
+
+![](https://dl.dropbox.com/u/656693/griddle_structure.png)
