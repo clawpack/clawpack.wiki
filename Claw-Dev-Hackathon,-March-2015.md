@@ -1,6 +1,6 @@
 ## Clawpack Developers Meeting and Sprints 
 ## Thursday, March 19, 2015
-### University of Utah  (Room TBA)
+### University of Utah -- Leroy Cowels Building (LCB), Room 218
 
 The session will run roughly from 9:00am to 5:00pm.  
 
