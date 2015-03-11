@@ -5,3 +5,4 @@
 - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
 - CEP #6: [Install all Python code to site-packages](cep6)
 - CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
+- CEP #8: [Create a Controller to Manage I/O for All Packages](CEP8)
