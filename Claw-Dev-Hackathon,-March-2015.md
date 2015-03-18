@@ -2,7 +2,9 @@
 ## Thursday, March 19, 2015
 ### University of Utah -- Leroy Cowels Building (LCB), Room 218
 
-[Map](http://depts.washington.edu/clawpack/CowelsBuilding.png)
+[Map of Building](http://depts.washington.edu/clawpack/CowelsBuilding.png)
+
+[Bus from Salt Palace](https://www.google.com/maps/dir/Salt+Palace+Convention+Center,+South+West+Temple,+Salt+Lake+City,+UT/Presidents+Cir,+Salt+Lake+City,+UT+84112/@40.768695,-111.8922282,14z/data=!3m1!4b1!4m17!4m16!1m5!1m1!1s0x8752f50674b2cb45:0x8825a80f25bb4f38!2m2!1d-111.894173!2d40.767211!1m5!1m1!1s0x87525f8c07fc6ffd:0xe5f9dcc93ac7c4d!2m2!1d-111.8504006!2d40.765479!2m2!7e2!8j1426750920!3e3)
 
 The session will run roughly from 9:00am to 5:00pm.  
 
@@ -12,7 +14,7 @@ Some of us may also be around on Friday, March 20, continuing to hack in a coffe
 
 ### Possible Topics:
 
-- Visualization: [visclaw issues](https://github.com/clawpack/visclaw/issues), [griddle](https://github.com/ketch/griddle), yt for 3d, etc.
+- Visualization: [visclaw issues](https://github.com/clawpack/visclaw/issues), [griddle](https://github.com/ketch/griddle), yt for 3d, etc.  [Paraview](http://www.paraview.org/python) should be considered further.
   
 - Riemann solvers: Further discussion of the [enhancement proposals](https://github.com/clawpack/clawpack/wiki/Enhancement-Proposals)
 
@@ -22,4 +24,8 @@ Some of us may also be around on Friday, March 20, continuing to hack in a coffe
 
 ![](https://dl.dropbox.com/u/656693/griddle_structure.png)
 
-- Please suggest more topics here...
+### Mini-projects that people might want to tackle...
+
+- The [rjleveque/3d_slices](https://github.com/rjleveque/amrclaw/tree/3d_slices) branch of `amrclaw` contains the first pass for 3d output of 2d slices (rather than the full 3d data set) so it can be viewed with 2d `visclaw` tools.  See `$CLAW/amrclaw/dev/advection_3d_inflow/README.txt` on that branch for more details and suggestions for improvement.
+
+### Please suggest more topics or mini-projects!
