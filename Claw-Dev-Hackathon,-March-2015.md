@@ -32,6 +32,9 @@ Set some specific times for discussions that several people might want to partic
 
 ![](https://dl.dropbox.com/u/656693/griddle_structure.png)
 
+ - CEP discussions
+  - 
+
 ### Mini-projects that people might want to tackle...
 
 - The [rjleveque/3d_slices](https://github.com/rjleveque/amrclaw/tree/3d_slices) branch of `amrclaw` contains the first pass for 3d output of 2d slices (rather than the full 3d data set) so it can be viewed with 2d `visclaw` tools.  See `$CLAW/amrclaw/dev/advection_3d_inflow/README.txt` on that branch for more details and suggestions for improvement.
