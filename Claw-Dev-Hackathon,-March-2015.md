@@ -12,6 +12,14 @@ This hackathon will take place following the [SIAM CSE Conference](http://www.si
 
 Some of us may also be around on Friday, March 20, continuing to hack in a coffee shop or elsewhere. 
 
+### Schedule:
+
+Set some specific times for discussions that several people might want to participate in...
+
+- Visualization
+- Installation
+- Riemann solvers
+
 ### Possible Topics:
 
 - Visualization: [visclaw issues](https://github.com/clawpack/visclaw/issues), [griddle](https://github.com/ketch/griddle), yt for 3d, etc.  [Paraview](http://www.paraview.org/python) should be considered further.
