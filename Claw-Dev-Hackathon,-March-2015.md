@@ -2,6 +2,8 @@
 ## Thursday, March 19, 2015
 ### University of Utah -- Leroy Cowels Building (LCB), Room 218
 
+[Map](http://depts.washington.edu/clawpack/CowelsBuilding.png)
+
 The session will run roughly from 9:00am to 5:00pm.  
 
 This hackathon will take place following the [SIAM CSE Conference](http://www.siam.org/meetings/cse15/index.php).  If you're at the conference, don't miss the [Clawpack Minisymposterium](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=20422).
