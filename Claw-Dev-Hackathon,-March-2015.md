@@ -33,7 +33,14 @@ Set some specific times for discussions that several people might want to partic
 ![](https://dl.dropbox.com/u/656693/griddle_structure.png)
 
  - CEP discussions
-  - 
+   - CEP #1: [Develop pointwise Riemann solvers](https://github.com/clawpack/riemann/issues/87)
+   - CEP #2: [Change Output File Naming Convention](https://github.com/clawpack/clawpack/issues/51)
+   - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](https://github.com/clawpack/riemann/issues/92)
+   - CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
+   - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
+   - CEP #6: [Install all Python code to site-packages](cep6)
+   - CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
+   - CEP #8: [Create a Controller to Manage I/O for All Packages](CEP8)
 
 ### Mini-projects that people might want to tackle...
 
