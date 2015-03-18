@@ -1,3 +1,4 @@
 Welcome to the clawpack wiki!
 
-[[Release|Release-procedure]]
+ - [[Release|Release-procedure]]
+ - Clawpack enhancement proposals (CEPs)
