@@ -60,11 +60,12 @@ Set some specific times for discussions that several people might want to partic
 - Explore state of [mplot3d](http://matplotlib.org/gallery.html#mplot3d) tools for plotting surfaces, e.g. for tsunami surface + topography as in [this animation](http://depts.washington.edu/clawpack/links/nthmp-benchmarks/monai-valley/movie/monai-1.html)
 - Explore vtk output format and write code to output from PyClaw, AMRClaw, etc.  (ForestClaw has this capability.)
 
-### Please suggest more topics or mini-projects!
+## Please suggest more topics or mini-projects!
 
-## Google Earth Visualization
+### Google Earth Visualization
 - I have a list of several short projects (less than 10 lines of code!) for our Google Earth project on visualizing GeoClaw output.  For example : 
 1.  Setting up something so the user can specify a time of an event (either in UTC or local time) and pass that to Google Earth so it shows up correctly in the time slider.  
 2.  Fix color map to more closely match the Google Earth colors
 3.  Add a legend
-4.  See more issues on the Clawpack page : 
+4.  See more issues on the Clawpack page : [Issues 125](https://github.com/clawpack/visclaw/issues/125) to 
+[Issues 136](https://github.com/clawpack/visclaw/issues/136)
