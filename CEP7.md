@@ -1,5 +1,14 @@
 # Run-Time and Compile-Time Option Handling for Fortran Code
 
+<table>
+<tr><td> Status </td><td> Accepted </td></tr>
+<tr><td> Author </td><td> Kyle Mandli &lt;kyle.mandli@gmail.com&gt;</td></tr>
+<tr><td> Created </td><td> March 19th, 2015</td></tr>
+<tr><td> Updated </td><td> March 19th, 2015</td></tr>
+<tr><td> Discussion </td><td> </td></tr>
+<tr><td> Implementation </td><td>  </td></tr>
+</table>
+
 ## Motivation
 Currently options in the Fortran codes are handled in two ways, via inputting run-time parameters (e.g. `output_format`) through the Python interface or ASCII files or by modifying the Makefiles to include the appropriate source (e.g. the storm surge capabilities in GeoClaw).  This proposal aims to do two things:
 
