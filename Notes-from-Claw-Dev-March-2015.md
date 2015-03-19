@@ -31,13 +31,13 @@
 
 ### Installation
 
-- General Python installation
+- [Install all Python code to site-packages](cep6)
   - Need to separate out install for users vs. developers where users do not modify source and developers do.
   - Decided for user installs we will install ALL python source to `site-packages` (including the Fortran).
   - Need to clean up setup.py and write better documentation for installing in user and developer modes
 - Want to have clawpack/clawpack updated automatically when a PR is issued
--
-
+- [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
+  - Agreed to start to use pre-processor flags for use of packages such as NetCDF while trying to retain run-time options where at all possible
 
 
 
