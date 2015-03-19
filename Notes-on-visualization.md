@@ -26,6 +26,7 @@
 
 ### Parameter sweeps:
 
+- Kyle has some nice tools at https://github.com/mandli/tohoku-pc
 
 
 
