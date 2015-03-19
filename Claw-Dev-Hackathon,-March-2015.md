@@ -25,6 +25,8 @@ Set some specific times for discussions that several people might want to partic
 
 - Installation.  See list of topics below.
 
+- Release 5.3.0 and paper
+
 ### Possible Topics:
 
 - Visualization: [visclaw issues](https://github.com/clawpack/visclaw/issues), [griddle](https://github.com/ketch/griddle), yt for 3d, etc.  [Paraview](http://www.paraview.org/python) should be considered further.
