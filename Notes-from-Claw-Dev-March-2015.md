@@ -29,7 +29,14 @@
 
 - Kyle has some nice tools at https://github.com/mandli/tohoku-pc
 
+### Installation
 
+- General Python installation
+  - Need to separate out install for users vs. developers where users do not modify source and developers do.
+  - Decided for user installs we will install ALL python source to `site-packages` (including the Fortran).
+  - Need to clean up setup.py and write better documentation for installing in user and developer modes
+- Want to have clawpack/clawpack updated automatically when a PR is issued
+-
 
 
 
