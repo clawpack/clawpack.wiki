@@ -17,18 +17,22 @@ Some of us may also be around on Friday, March 20, continuing to hack in a coffe
 Set some specific times for discussions that several people might want to participate in...
 
 - 9:00 General discussion and planning the day
-- Riemann solvers
+
+- 10:30 Visualization.  3D viz, refactoring VisClaw.
+  Postprocessing, analysis, parameter sweeps, Pandas.
+
+- 11:30 Installation:  CEP #6, CEP #7, griddle.
+
+- 1:00 Riemann solvers
   - Pointwise solvers.  See possible mini-projects below.
   - Changes to interface?  See CEPs below.
 
-- Third order methods
+- 1:30 Third order methods
 
-- Visualization.  3D viz, refactoring VisClaw.
-  Postprocessing, analysis, parameter sweeps, Pandas.
+- 1:30 Time stepping
 
-- Installation:  CEP #6, CEP #7, griddle.
 
-- Release 5.3.0 and paper
+- 4:00 Release 5.3.0 and paper
 
 ### Possible Topics:
 
