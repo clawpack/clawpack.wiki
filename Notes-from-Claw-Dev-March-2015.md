@@ -29,7 +29,7 @@
 
 - Kyle has some nice tools at https://github.com/mandli/tohoku-pc
 
-### Installation
+## Installation
 
 - [Install all Python code to site-packages](cep6)
   - Need to separate out install for users vs. developers where users do not modify source and developers do.
@@ -38,6 +38,20 @@
 - Want to have clawpack/clawpack updated automatically when a PR is issued
 - [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
   - Agreed to start to use pre-processor flags for use of packages such as NetCDF while trying to retain run-time options where at all possible
+
+- [clawpack/clawpack#44](https://github.com/clawpack/clawpack/issues/44) assigned to Kyle
+- Move all Python code so it gets installed in site-packages, so never set `PYTHONPATH`.
+- Refer users to code online if they want to look at it.
+- Improve instructions for installation.
+- Do not move geoclaw/python stuff into pyclaw because separate repos much better for development.
+- Create mechanism so that any merge into master in any repo creates new PR on clawpack/clawpack [#58](https://github.com/clawpack/clawpack/issues/58)
+
+### Run-time, compile-time options
+
+- Use `ifdef` instead of different versions of code with / without NetCDF, for example.
+- Storm surge -- some places where only a small amount of new code needed in some routines.
+- Need documentation.
+
 
 
 
