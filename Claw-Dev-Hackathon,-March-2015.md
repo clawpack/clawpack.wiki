@@ -21,6 +21,8 @@ Set some specific times for discussions that several people might want to partic
   - Pointwise solvers.  See possible mini-projects below.
   - Changes to interface?  See CEPs below.
 
+- Third order methods
+
 - Visualization.  3D viz, refactoring VisClaw.
 
 - Installation:  CEP #6, CEP #7, griddle.
