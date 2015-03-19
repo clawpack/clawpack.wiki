@@ -61,3 +61,10 @@ Set some specific times for discussions that several people might want to partic
 - Explore vtk output format and write code to output from PyClaw, AMRClaw, etc.  (ForestClaw has this capability.)
 
 ### Please suggest more topics or mini-projects!
+
+## Google Earth Visualization
+- I have a list of several short projects (less than 10 lines of code!) for our Google Earth project on visualizing GeoClaw output.  For example : 
+1.  Setting up something so the user can specify a time of an event (either in UTC or local time) and pass that to Google Earth so it shows up correctly in the time slider.  
+2.  Fix color map to more closely match the Google Earth colors
+3.  Add a legend
+4.  See more issues on the Clawpack page : 
