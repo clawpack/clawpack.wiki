@@ -21,9 +21,9 @@ Set some specific times for discussions that several people might want to partic
   - Pointwise solvers.  See possible mini-projects below.
   - Changes to interface?  See CEPs below.
 
-- Visualization.  See list of topics below.
+- Visualization.  3D viz, refactoring VisClaw.
 
-- Installation.  See list of topics below.
+- Installation:  CEP #6, CEP #7, griddle.
 
 - Release 5.3.0 and paper
 
