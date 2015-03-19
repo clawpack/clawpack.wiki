@@ -62,7 +62,8 @@ Set some specific times for discussions that several people might want to partic
 
 ## Please suggest more topics or mini-projects!
 
-### Google Earth Visualization
+### Google Earth Visualization 
+Here is a sample of the current state of our visualization project [GeoClaw in GoogleEarth](http://math.boisestate.edu/~calhoun/visclaw/GoogleEarth/)
 - I have a list of several short projects (less than 10 lines of code!) for our Google Earth project on visualizing GeoClaw output.  For example : 
 1.  Setting up something so the user can specify a time of an event (either in UTC or local time) and pass that to Google Earth so it shows up correctly in the time slider.  
 2.  Fix color map to more closely match the Google Earth colors
