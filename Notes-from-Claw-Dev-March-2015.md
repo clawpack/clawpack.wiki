@@ -69,6 +69,7 @@
  - Flux function is augmented with additional terms for high-order derivatives before applying DG.
 
 
-
+# Time stepping
+- How to use SharpClaw as the "right-hand-side" within your own time-stepping code?  There is an example here: https://github.com/Parallel-in-Time/pySDC/tree/master/examples/sharpclaw
 
 
