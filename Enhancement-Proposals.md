@@ -23,7 +23,7 @@ Each CEP should have a table/area at the top with the following information:
 </table>
 
 - CEP #1: [Develop pointwise Riemann solvers](https://github.com/clawpack/riemann/issues/87) -- Implemented
-- CEP #2: [Change Output File Naming Convention](https://github.com/clawpack/clawpack/issues/51)
+- CEP #2: [Change Output File Naming Convention](https://github.com/clawpack/clawpack/issues/51) -- Accepted
 - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](https://github.com/clawpack/riemann/issues/92)
 - CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
 - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
