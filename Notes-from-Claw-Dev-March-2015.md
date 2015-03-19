@@ -54,11 +54,16 @@
 
 ## Riemann solvers
 
-- Pointwise a good idea.  Do not see a need for passing in row above/below to normal solvers.
+- Pointwise a good idea.  Do not see a need for passing in row above/below to normal solvers.  @brisadavis is starting to work on this.
 - `geometry` popular but not backward compatible --- defer for now, along with other CEPs.
 
 ## Third order methods
 
+- Christiane Helzel's recent work implementing 3rd order L-W for systems.
+  - Uses f-wave formulation since involves (f'(q)f(q))_x, etc.
+  - Need to distinguish between cell averages and point-wise values.  In 1d, simple formula to compute ptwise from averages. In multi-dim case, need to do multi-dim reconstruction.  This should be done outside or Riemann solver, e.g. in `flux1`.
+  - Flux limiter currently used - is there a good way to limit Z-waves instead?
+  - Works well for scalar problems. Some improvement for systems, but not fully 3rd order.
 
 
 
