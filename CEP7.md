@@ -5,7 +5,7 @@
 <tr><td> Author </td><td> Kyle Mandli &lt;kyle.mandli@gmail.com&gt;</td></tr>
 <tr><td> Created </td><td> March 19th, 2015</td></tr>
 <tr><td> Updated </td><td> March 19th, 2015</td></tr>
-<tr><td> Discussion </td><td> (https://github.com/clawpack/clawpack/issues/59) </td></tr>
+<tr><td> Discussion </td><td> <a href="https://github.com/clawpack/clawpack/issues/59">Issue #59</a> </td></tr>
 <tr><td> Implementation </td><td>  </td></tr>
 </table>
 
