@@ -64,7 +64,7 @@ Set some specific times for discussions that several people might want to partic
 - Develop a notebook template for quickly testing a Riemann solver.
 - The [rjleveque/3d_slices](https://github.com/rjleveque/amrclaw/tree/3d_slices) branch of `amrclaw` contains the first pass for 3d output of 2d slices (rather than the full 3d data set) so it can be viewed with 2d `visclaw` tools.  See `$CLAW/amrclaw/dev/advection_3d_inflow/README.txt` on that branch for more details and suggestions for improvement.
 - Explore state of [mplot3d](http://matplotlib.org/gallery.html#mplot3d) tools for plotting surfaces, e.g. for tsunami surface + topography as in [this animation](http://depts.washington.edu/clawpack/links/nthmp-benchmarks/monai-valley/movie/monai-1.html)
-- Explore vtk output format and write code to output from PyClaw, AMRClaw, etc.  (ForestClaw has this capability.)
+- Explore vtk output format and write code to output from PyClaw, AMRClaw, etc.  (ForestClaw and PetClaw have this capability.)
 
 ## Please suggest more topics or mini-projects!
 
