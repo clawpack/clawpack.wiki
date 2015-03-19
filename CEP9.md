@@ -13,4 +13,13 @@ Some potential drawbacks are:
 
 # Specification
 
+A detailed specification needs to be developed.  The current state is in this repository:
+
+https://github.com/ketch/griddle
+
+which will be moved to the Clawpack organization if this CEP moves forward.
+
 # Questions
+- Should this package be under the Clawpack Python namespace or not?
+- Where should it be hosted?  Under the Clawpack organization on Github?
+- Should we rely on a third-party package for gallery generation?  An example using Sigal is here: https://dl.dropboxusercontent.com/u/656693/griddle_gallery/index.html
