@@ -35,19 +35,19 @@
   - Need to separate out install for users vs. developers where users do not modify source and developers do.
   - Decided for user installs we will install ALL python source to `site-packages` (including the Fortran).
   - Need to clean up setup.py and write better documentation for installing in user and developer modes
-- Want to have clawpack/clawpack updated automatically when a PR is issued
-- [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
-  - Agreed to start to use pre-processor flags for use of packages such as NetCDF while trying to retain run-time options where at all possible
 
+- Want to have clawpack/clawpack updated automatically when a PR is issued
 - [clawpack/clawpack#44](https://github.com/clawpack/clawpack/issues/44) assigned to Kyle
 - Move all Python code so it gets installed in site-packages, so never set `PYTHONPATH`.
 - Refer users to code online if they want to look at it.
 - Improve instructions for installation.
-- Do not move geoclaw/python stuff into pyclaw because separate repos much better for development.
-- Create mechanism so that any merge into master in any repo creates new PR on clawpack/clawpack [#58](https://github.com/clawpack/clawpack/issues/58)
+- Do not move `geoclaw/python` stuff into `pyclaw` because separate repos much better for development.
+- Create mechanism so that any merge into master in any repo creates new PR on `clawpack/clawpack` [#58](https://github.com/clawpack/clawpack/issues/58)
 
 ### Run-time, compile-time options
 
+- [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
+  - Agreed to start to use pre-processor flags for use of packages such as NetCDF while trying to retain run-time options where at all possible
 - Use `ifdef` instead of different versions of code with / without NetCDF, for example.
 - Storm surge -- some places where only a small amount of new code needed in some routines.
 - Need documentation.
