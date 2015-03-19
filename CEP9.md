@@ -1,3 +1,12 @@
+<table>
+<tr><td> Status </td><td> Active </td></tr>
+<tr><td> Author </td><td> David Ketcheson &lt;dketch@gmail.com&gt;</td></tr>
+<tr><td> Created </td><td> March 19, 2015</td></tr>
+<tr><td> Updated </td><td> March 19, 2015</td></tr>
+<tr><td> Discussion </td><td> </td></tr>
+<tr><td> Implementation </td><td> link to the PR </td></tr>
+</table>
+
 # Motivation
 
 The basic parts of PyClaw (geometry, state, solution, IO) represent a useful component that is not inherently tied to finite volume methods or hyperbolic conservation laws.  VisClaw seems to belong with these as part of a package focused on representing time-dependent data on collections of structured, mapped grids.  It is proposed that we extract all these pieces into a separate, pure-python module.  It may make sense for this module (I'm calling it "Griddle" for the moment, though I'd welcome a better name) to live outside the Clawpack namespace (though it could be convenient to put it under the Clawpack Github organization anyway).  Some advantages of this are:
