@@ -28,6 +28,6 @@ Each CEP should have a table/area at the top with the following information:
 - CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
 - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
 - CEP #6: [Install all Python code to site-packages](cep6) -- Implemented
-- CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
-- CEP #8: [Create a Controller to Manage I/O for All Packages](CEP8)
-- CEP #9: [Create pure-Python library for geometry, state, I/O, and vis outside of Clawpack](CEP9)
+- CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7) -- Accepted
+- CEP #8: [Create a Controller to Manage I/O for All Packages](CEP8) -- Active
+- CEP #9: [Create pure-Python library for geometry, state, I/O, and vis outside of Clawpack](CEP9) -- Accepted
