@@ -1,5 +1,14 @@
 # Create a Controller to Manage I/O for All Packages
 
+<table>
+<tr><td> Status </td><td> Active </td></tr>
+<tr><td> Author </td><td> Kyle Mandli &lt;kyle.mandli@gmail.com&gt;</td></tr>
+<tr><td> Created </td><td> March 19th, 2015</td></tr>
+<tr><td> Updated </td><td> March 19th, 2015</td></tr>
+<tr><td> Discussion </td><td> <a href="https://github.com/clawpack/clawpack/issues/60">Issue #60</a> </td></tr>
+<tr><td> Implementation </td><td>  </td></tr>
+</table>
+
 ## Motivation
 
 We have a bit of an issue with handling I/O throughout the Clawpack packages.  The particular problem includes the reimplementation of a number of ways for implementing I/O, in particular in VisClaw, that has lead to difficult to diagnose bugs.  This CEP is intended to address this problem by attempting to create an object which can store the needed state and options of I/O handling and provide a uniform interface to interfacing with the all the types of files that are handled in Clawpack.
