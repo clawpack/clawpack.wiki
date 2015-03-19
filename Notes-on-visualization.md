@@ -1,0 +1,34 @@
+### Donna's google earth tools: https://github.com/donnaaboise/visclaw/tree/googleearth
+
+- `plotfigure.kml_xlimits` etc. specified in `setplot.py`
+
+- Why is this attribute of `plotfigure` rather than `plotaxes`? Can only have one axes for a kml figure.
+
+- Would be nice to have transparent where wave amplitude below some tolerance.
+
+### Griddle
+
+- Data may be in memory rather than reading from disk.
+- Create figure and keep handle, not easily available in `visclaw`.
+- Uses dictionary with attributes `data`, `field`, etc. rather than defining new custom class.
+- Less hierarchical -- each `plotitem` tells what axis it's on.
+- Gallery generation using https://github.com/saimn/sigal -- possible replacement for `plotpages.py` with `make plots`?
+- Order in which things get plotted:  finer patches get plotted on top of coarser, can specify custom order items.
+
+**Proposal:** Make `clawpack/griddle` a separate repository, which eventually would include new I/O routines and other stuff that's not Clawpack-specific.  
+
+### Pandas:
+
+- New data analysis package Used extensively, especially in finance.
+- dataframe: each entry could be results from one run, with metadata about parameters used to produce them.
+- time series: data with time stamps or other sequential.  Might be useful for gauges. Built in statistical tools.
+- Would be nice to make notebook with various examples.
+
+### Parameter sweeps:
+
+
+
+
+
+
+
