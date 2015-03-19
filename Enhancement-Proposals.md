@@ -28,7 +28,7 @@ The status options mean:
 - *Rejected*: The proposal will not be implemented
 - *Implemented*: A pull request implementing the proposal has been merged into the master branch
 
-- CEP #1: [Develop pointwise Riemann solvers](https://github.com/clawpack/riemann/issues/87) -- Implemented
+- CEP #1: [Develop pointwise Riemann solvers](CEP1) -- Implemented
 - CEP #2: [Change Output File Naming Convention](CEP2) -- Accepted
 - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](https://github.com/clawpack/riemann/issues/92)
 - CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
