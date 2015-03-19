@@ -16,9 +16,14 @@ Some of us may also be around on Friday, March 20, continuing to hack in a coffe
 
 Set some specific times for discussions that several people might want to participate in...
 
-- Visualization
-- Installation
+- 9:00 General discussion and planning the day
 - Riemann solvers
+  - Pointwise solvers.  See possible mini-projects below.
+  - Changes to interface?  See CEPs below.
+
+- Visualization.  See list of topics below.
+
+- Installation.  See list of topics below.
 
 ### Possible Topics:
 
@@ -32,7 +37,9 @@ Set some specific times for discussions that several people might want to partic
 
 ![](https://dl.dropbox.com/u/656693/griddle_structure.png)
 
- - CEP discussions
+- Installation issues: Library vs. source code, `pip install`, `-e` option, path problems, relocatable install, 
+
+- CEP discussions
    - CEP #1: [Develop pointwise Riemann solvers](https://github.com/clawpack/riemann/issues/87)
    - CEP #2: [Change Output File Naming Convention](https://github.com/clawpack/clawpack/issues/51)
    - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](https://github.com/clawpack/riemann/issues/92)
@@ -41,11 +48,16 @@ Set some specific times for discussions that several people might want to partic
    - CEP #6: [Install all Python code to site-packages](cep6)
    - CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7)
    - CEP #8: [Create a Controller to Manage I/O for All Packages](CEP8)
- - Identify documentation deficiencies
- - Clawpack paper 
+
+- Identify documentation deficiencies
+- Clawpack paper 
 
 ### Mini-projects that people might want to tackle...
 
+- Pointwise Riemann solvers: Two or three Riemann solvers have been converted to pointwise form.  Using these as a model, convert others.
+- Develop a notebook template for quickly testing a Riemann solver.
 - The [rjleveque/3d_slices](https://github.com/rjleveque/amrclaw/tree/3d_slices) branch of `amrclaw` contains the first pass for 3d output of 2d slices (rather than the full 3d data set) so it can be viewed with 2d `visclaw` tools.  See `$CLAW/amrclaw/dev/advection_3d_inflow/README.txt` on that branch for more details and suggestions for improvement.
+- Explore state of [mplot3d](http://matplotlib.org/gallery.html#mplot3d) tools for plotting surfaces, e.g. for tsunami surface + topography.
+- Explore vtk output format and write code to output from PyClaw, AMRClaw, etc.  (ForestClaw has this capability.)
 
 ### Please suggest more topics or mini-projects!
