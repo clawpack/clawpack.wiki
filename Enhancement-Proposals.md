@@ -14,13 +14,19 @@ The CEP author should:
 Each CEP should have a table/area at the top with the following information:
 
 <table>
-<tr><td> Status </td><td> Active | Deferred | Accepted | Rejected | Implemented </td></tr>
+<tr><td> Status </td><td> Active | Accepted | Rejected | Implemented </td></tr>
 <tr><td> Author </td><td> Full Name &lt;full.name@gmail.com&gt;</td></tr>
 <tr><td> Created </td><td> April 6, 2013</td></tr>
 <tr><td> Updated </td><td> April 26, 2013</td></tr>
 <tr><td> Discussion </td><td> link to the issue where the CEP is being discussed </td></tr>
 <tr><td> Implementation </td><td> link to the PR </td></tr>
 </table>
+
+The status options mean:
+- *Active*: The proposal is being debated
+- *Accepted*: The proposal has been accepted but has not yet been implemented/merged
+- *Rejected*: The proposal will not be implemented
+- *Implemented*: A pull request implementing the proposal has been merged into the master branch
 
 - CEP #1: [Develop pointwise Riemann solvers](https://github.com/clawpack/riemann/issues/87) -- Implemented
 - CEP #2: [Change Output File Naming Convention](CEP2) -- Accepted
