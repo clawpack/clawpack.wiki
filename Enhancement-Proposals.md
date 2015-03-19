@@ -31,7 +31,7 @@ The status options mean:
 - CEP #1: [Develop pointwise Riemann solvers](CEP1) -- Implemented
 - CEP #2: [Change Output File Naming Convention](CEP2) -- Accepted
 - CEP #3: [Add `rp_data` derived type to Riemann solver function interface](CEP3) -- Active
-- CEP #4: [Place all Riemann solvers in Fortran 90 modules](https://github.com/clawpack/riemann/issues/89)
+- CEP #4: [Place all Riemann solvers in Fortran 90 modules](CEP4)
 - CEP #5: [Add `geometry` to Riemann solver function interface](https://github.com/clawpack/riemann/issues/88)
 - CEP #6: [Install all Python code to site-packages](cep6) -- Implemented
 - CEP #7: [Run-Time and Compile-Time Option Handling for Fortran Code](CEP7) -- Accepted
