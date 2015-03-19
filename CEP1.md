@@ -1,7 +1,7 @@
 <table>
 <tr><td> Status </td><td> Active </td></tr>
-<tr><td> Author </td><td> David Ketcheson &lt;dketch@gmail.com&gt;</td></tr>
-<tr><td> Created </td><td> March 19, 2015</td></tr>
+<tr><td> Author </td><td> Kyle Mandli &lt;kyle.mandli@gmail.com&gt;</td></tr>
+<tr><td> Created </td><td> Nov. 4, 2014</td></tr>
 <tr><td> Updated </td><td> March 19, 2015</td></tr>
 <tr><td> Discussion </td><td> <a href="https://github.com/clawpack/riemann/issues/87"> Riemann #87</a> </td></tr>
 <tr><td> Implementation </td><td> <a href="https://github.com/clawpack/riemann/pull/91"> Riemann #91 </a></td></tr>
