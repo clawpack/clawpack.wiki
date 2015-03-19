@@ -5,6 +5,12 @@ The basic parts of PyClaw (geometry, state, solution, IO) represent a useful com
 - Griddle may be useful to people who do not use Clawpack.
 - Griddle would not require a Fortran compiler, and would not require compilation of PyClaw or Riemann code at install.  Thus GeoClaw and AMRClaw installation would not require the compilation of PyClaw solvers.
 - It would be easier to avoid unnecessary coupling between the underlying data structures and the solvers, which would hopefully make both of them easier to maintain.
+
+Some potential drawbacks are:
+
+- We already have a lot of packages, and this introduces another one.  But it should eventually replace visclaw (along with much of pyclaw), so the number of packages would then be the same.
+- We may not want to have non-Clawpackers using our infrastructure code, because they might want to take it in different directions than we do.  Hopefully the benefits of having additional user/developers outweighs this.
+
 # Specification
 
 # Questions
