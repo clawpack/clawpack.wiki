@@ -12,6 +12,10 @@ This hackathon will take place following the [SIAM CSE Conference](http://www.si
 
 Some of us may also be around on Friday, March 20, continuing to hack in a coffee shop or elsewhere. 
 
+### Notes:
+
+https://github.com/clawpack/clawpack/wiki/Notes-from-Claw-Dev-March-2015
+
 ### Schedule:
 
 Set some specific times for discussions that several people might want to participate in...
