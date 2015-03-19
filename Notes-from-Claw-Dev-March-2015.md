@@ -52,6 +52,14 @@
 - Storm surge -- some places where only a small amount of new code needed in some routines.
 - Need documentation.
 
+## Riemann solvers
+
+- Pointwise a good idea.  Do not see a need for passing in row above/below to normal solvers.
+- `geometry` popular but not backward compatible --- defer for now, along with other CEPs.
+
+## Third order methods
+
+
 
 
 
