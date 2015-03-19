@@ -24,6 +24,7 @@ Set some specific times for discussions that several people might want to partic
 - Third order methods
 
 - Visualization.  3D viz, refactoring VisClaw.
+  Postprocessing, analysis, parameter sweeps, Pandas.
 
 - Installation:  CEP #6, CEP #7, griddle.
 
