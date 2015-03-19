@@ -11,7 +11,7 @@ The CEP author should:
 6. At that point, a pull request or issue should be opened to track the actual implementation.
 7. The CEP wiki page should be updated with information about the discussion and implementation.
 
-Each IPEP should have a table/area at the top with the following information:
+Each CEP should have a table/area at the top with the following information:
 
 <table>
 <tr><td> Status </td><td> Active | Deferred | Accepted | Rejected | Implemented </td></tr>
