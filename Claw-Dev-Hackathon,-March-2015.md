@@ -31,9 +31,9 @@ Set some specific times for discussions that several people might want to partic
   - Pointwise solvers.  See possible mini-projects below.
   - Changes to interface?  See CEPs below.
 
-- 1:30 Third order methods
+- 1:45 Third order methods
 
-- 1:30 Time stepping
+- 2:15 Time stepping
 
 
 - 4:00 Release 5.3.0 and paper
