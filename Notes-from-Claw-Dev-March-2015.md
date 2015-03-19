@@ -1,9 +1,10 @@
-### Donna's google earth tools: https://github.com/donnaaboise/visclaw/tree/googleearth
+## Visualization
 
+### Donna's google earth tools: 
+
+- https://github.com/donnaaboise/visclaw/tree/googleearth
 - `plotfigure.kml_xlimits` etc. specified in `setplot.py`
-
 - Why is this attribute of `plotfigure` rather than `plotaxes`? Can only have one axes for a kml figure.
-
 - Would be nice to have transparent where wave amplitude below some tolerance.
 
 ### Griddle
