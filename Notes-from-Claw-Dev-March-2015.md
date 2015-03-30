@@ -80,4 +80,5 @@ See https://github.com/clawpack/clawpack/wiki/Claw-Dev-Hackathon,-March-2015
 ## Time stepping
 - How to use SharpClaw as the "right-hand-side" within your own time-stepping code?  There is an example here: https://github.com/Parallel-in-Time/pySDC/tree/master/examples/sharpclaw
 
-
+## GeoClaw
+- Better support for other topo types: see https://github.com/clawpack/geoclaw/pull/137
