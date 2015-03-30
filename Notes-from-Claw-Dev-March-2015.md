@@ -1,3 +1,5 @@
+See https://github.com/clawpack/clawpack/wiki/Claw-Dev-Hackathon,-March-2015
+
 ## Visualization
 
 ### Donna's google earth tools: 
@@ -6,6 +8,7 @@
 - `plotfigure.kml_xlimits` etc. specified in `setplot.py`
 - Why is this attribute of `plotfigure` rather than `plotaxes`? Can only have one axes for a kml figure.
 - Would be nice to have transparent where wave amplitude below some tolerance.
+- See https://github.com/clawpack/visclaw/pull/150
 
 ### Griddle
 
@@ -24,6 +27,9 @@
 - dataframe: each entry could be results from one run, with metadata about parameters used to produce them.
 - time series: data with time stamps or other sequential.  Might be useful for gauges. Built in statistical tools.
 - Would be nice to make notebook with various examples.
+
+### Plotting slices of 3d results
+- Progress made by Donsub Rim and Chris Vogl.
 
 ### Parameter sweeps:
 
@@ -56,6 +62,8 @@
 
 - Pointwise a good idea.  Do not see a need for passing in row above/below to normal solvers.  @brisadavis is starting to work on this.
 - `geometry` popular but not backward compatible --- defer for now, along with other CEPs.
+- See https://github.com/clawpack/riemann/pull/101 for some  new pointwise solvers.
+- New repository to collect notebooks for a planned book on Riemann solvers: https://github.com/clawpack/riemann_book
 
 ## Third order methods
 
@@ -69,7 +77,7 @@
  - Flux function is augmented with additional terms for high-order derivatives before applying DG.
 
 
-# Time stepping
+## Time stepping
 - How to use SharpClaw as the "right-hand-side" within your own time-stepping code?  There is an example here: https://github.com/Parallel-in-Time/pySDC/tree/master/examples/sharpclaw
 
 
