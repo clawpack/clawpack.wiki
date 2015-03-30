@@ -8,7 +8,7 @@ See https://github.com/clawpack/clawpack/wiki/Claw-Dev-Hackathon,-March-2015
 - `plotfigure.kml_xlimits` etc. specified in `setplot.py`
 - Why is this attribute of `plotfigure` rather than `plotaxes`? Can only have one axes for a kml figure.
 - Would be nice to have transparent where wave amplitude below some tolerance.
-- See https://github.com/clawpack/visclaw/pull/150
+- Progress made by Donna Calhoun and Tommaso Buvoli, see https://github.com/clawpack/visclaw/pull/150
 
 ### Griddle
 
