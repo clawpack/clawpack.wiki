@@ -57,6 +57,7 @@ See https://github.com/clawpack/clawpack/wiki/Claw-Dev-Hackathon,-March-2015
 - Use `ifdef` instead of different versions of code with / without NetCDF, for example.
 - Storm surge -- some places where only a small amount of new code needed in some routines.
 - Need documentation.
+- See https://github.com/clawpack/clawutil/pull/84
 
 ## Riemann solvers
 
@@ -82,3 +83,6 @@ See https://github.com/clawpack/clawpack/wiki/Claw-Dev-Hackathon,-March-2015
 
 ## GeoClaw
 - Better support for other topo types: see https://github.com/clawpack/geoclaw/pull/137
+
+## Misc.
+- Fixed recursive Makefile calls so e.g. `make .plots -f <makefilename>` works properly: https://github.com/clawpack/clawutil/pull/83
