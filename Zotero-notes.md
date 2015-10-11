@@ -28,3 +28,5 @@ If you select papers and hit Cmd-Shift-C it will copy something to your clipboar
 In principle from the Shortcuts tab in preferences you can set Cmd-Shift-A to do something different than Cmd-Shift-C but I couldn't get this to work.
 
 Another issue I've run into is that capitalization in titles is not handled properly when exporting to bibtex. If you change the metadata title to include braces as you would in bibtex, e.g. "Velocity Measurements Near {Hawaii} Compared to Model Simulations of the 11 {March} 2011 {Tohoku} Tsunami", then exporting from Zotero will change all the braces to `\{` and `\}`, and then it gets typeset in LaTeX with braces appearing (but no caps).   But it turns out if you give the item the tag `#LaTeX` in Zotero, then it exports the title verbatim, see https://zotplus.github.io/better-bibtex/.
+
+[Zotfile](http://zotfile.com/index.html) seems useful to have Zotero store everything where you want it to, e.g. in a directory under Dropbox.  Then it's easier to view your pdf files from another device, and apparently also use Zotero on an iPad or iPhone using [Zotpad](http://www.zotpad.com/), e.g. to mark up pdf files with iAnnotate.
