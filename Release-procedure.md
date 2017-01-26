@@ -61,13 +61,15 @@ Drag and drop tar.gz file.
 * Update download URL under "full install" at http://clawpack.github.io/doc/installing.html.
 
 * Update PyPI
-**Note**: do NOT use twine or "setup.py upload" to upload to Pypi.  You need to go to the Pypi website and manually upload the tarball. 
+
 ```
 git checkout -b 5.0.x
 git add setup.py
 git push clawpack 5.0.x:5.0.x
 python setup.py register
 ```
+
+**Note**: do NOT use twine or "setup.py upload" to upload to Pypi.  You need to go to the Pypi website and manually upload the tarball. 
 
 * Upload file: https://pypi.python.org/pypi?name=clawpack&version=5.2.0&:action=files
 
