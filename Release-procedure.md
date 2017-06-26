@@ -1,3 +1,9 @@
+## New instructions:
+
+The instructions on on this wiki page are largely out of date.
+
+See http://www.clawpack.org/howto_release.html for a newer version.
+
 ### Release candidate procedure:
 
 *  Make sure that clawpack/clawpack points to the latest master intended for release on each of the submodules and that tests pass.
