@@ -10,7 +10,7 @@
 
 ## Griddle Framework
 
-- Update existing griddle code to work with current versions of yt, Clawpack, and matplotlib
+- Update existing [griddle code](https://github.com/ketch/griddle) to work with current versions of yt, Clawpack, and matplotlib
 - Develop plotting code for existing non-AMR examples to work with Griddle
 - Develop plotting code for AMR examples to work with Griddle using yt (only)
 - Write a translator to take a setplot.py and output a griddle plotting script
