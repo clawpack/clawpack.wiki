@@ -1,17 +1,41 @@
-## Better Connection to Google Earth Products for Output from GeoClaw
+## Introduction
+
+This page contains a list of ideas for students applying to the Google Summer of Code in 2020.  Clawpack is participating under the NumFOCUS umbrella so students should apply to the NumFOCUS organization.  NumFOCUS has a number of [tips for your application](https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md).  Please note that you MUST apply through the NumFOCUS page on the [Google Summer of Code website](https://summerofcode.withgoogle.com/organizations/5447807656263680/).
+
+## Project Ideas
+
+### Better Connection to Google Earth Products for Output from GeoClaw
 (possibly two projects, one to move to newer API and another to write better KML)
 
-- Mentors: Donna Calhoun, Randy LeVeque, Kyle Mandli
-- Goal: GeoClaw has some capability to be visualized on Google Earth but at this point it’s hard to use and breaks often. A combination of refactoring the existing code and utilizing the unique multi-level resolutions available to visualize the flows more quickly will be the goal in this project.
+#### Idea
 
-## Build Out the YT backend for Plotting
-- Mentors: David Ketcheson, Randy LeVeque, Kyle Mandli
-- Goal: Write a backend that would use the `yt` package rather the `matplotlib` to do visualization for all of Clawpack. The particularly difficult here is with the adaptive meshing again.
+GeoClaw has some capability to be visualized on Google Earth but at this point it’s hard to use and breaks often. A combination of refactoring the existing code and utilizing the unique multi-level resolutions available to visualize the flows more quickly will be the goal in this project.
 
-## Griddle Framework
+#### Difficulty
 
-- Mentors: David Ketcheson
-- Update existing [griddle code](https://github.com/ketch/griddle) to work with current versions of yt, Clawpack, and matplotlib
+#### Required Knowledge
+
+#### Mentors
+
+@donnaaboise, @rjleveque, @mandli
+
+### Build Out the YT backend for Plotting
+
+Write a backend that would use the `yt` package rather the `matplotlib` to do visualization for all of Clawpack. The particularly difficult here is with the adaptive meshing again.
+
+#### Difficulty
+
+#### Required Knowledge
+
+#### Mentors
+@dketch, @rjleveque, @mandli
+
+### Implement Griddle Framework
+
+Update existing [griddle code](https://github.com/ketch/griddle) to work with current versions of yt, Clawpack, and matplotlib.
+
+#### Details
+
 - Develop plotting code for existing non-AMR examples to work with Griddle
 - Develop plotting code for AMR examples to work with Griddle using yt (only)
 - Write a translator to take a setplot.py and output a griddle plotting script
@@ -19,3 +43,11 @@
 
 Optional further goals could include interfacing with more plotting packages or developing Jupyter notebook widgets for sophisticated visualization tasks.
 Having a small set of representative examples as a basis for a sort of "test driven development" would be great.  We should include some from each of the Clawpack codes.
+
+#### Difficulty
+
+#### Required Knowledge
+
+#### Mentors
+
+@dketch, @mandli
