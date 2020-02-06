@@ -9,7 +9,7 @@ Clawpack (“Conservation Laws Package”) is a collection of finite volume meth
 
 #### Idea
 
-GeoClaw has some capability to be visualized on Google Earth but at this point it’s hard to use and breaks often. A combination of refactoring the existing code and utilizing the unique multi-level resolutions available to visualize the flows more quickly will be the goal in this project.
+GeoClaw has some capabilities for visualizing simulations results on Google Earth, but some of it is hard to use and/or does not have as many features as desired.  A combination of refactoring the existing code and utilizing the unique multi-level resolutions available to visualize the flows more quickly will be the goal in this project.
 
 #### Difficulty
 
