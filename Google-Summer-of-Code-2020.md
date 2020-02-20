@@ -47,7 +47,7 @@ Write a backend that would use the `yt` package rather the `matplotlib` to do vi
 #### Required Knowledge
 
 #### Mentors
-@dketch, @rjleveque, @mandli
+@dketch, @mandli
 
 ### Implement Griddle Framework
 
