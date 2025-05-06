@@ -68,14 +68,22 @@ Drag and drop tar.gz file.
 
 * Update PyPI
 
+Note that you will need all the Clawpack dependencies installed, as well as the Python modules `build` and `twine`.
+Then do the following in a terminal:
+
 ```
-git checkout -b 5.0.x
-git add setup.py
-git push clawpack 5.0.x:5.0.x
-python setup.py register
+    mkdir tmp
+    cd tmp
+    git clone https://github.com/clawpack/clawpack.git
+    cd clawpack
+    git submodule init
+    git submodule update
+    python3 -m build
+    twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+    twine upload dist/*
 ```
 
-**Note**: do NOT use twine or "setup.py upload" to upload to Pypi.  You need to go to the Pypi website and manually upload the tarball. 
+The last command will ask you for a pypi API token, which you must have.
 
 * Upload file: https://pypi.python.org/pypi?name=clawpack&version=5.2.0&:action=files
 
